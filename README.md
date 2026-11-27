@@ -33,21 +33,10 @@ I turn AI capabilities into product experiences people can understand, control, 
 
 [查看方法与安装说明 →](https://github.com/Vinniechenyu/Derive-Experience-Design#readme)
 
-### [Report Deck Skill](https://github.com/Vinniechenyu/report-deck-skill)
-**把零散材料组织成支持决策的汇报。**
-
-从材料诊断、叙事组织到 16:9 HTML 演示与交付校验，将分析结论做成可演示的成果。前端呈现层基于 [SchihHsin/report-ppt-skill](https://github.com/SchihHsin/report-ppt-skill) 改编。
-
-[查看用法与示例 →](https://github.com/Vinniechenyu/report-deck-skill#readme)
-
 ## How I build
 
 **理解问题 → 推导体验策略 → 编码验证 → 沉淀可复用方法**
 
 我关心三个问题：用户能否理解系统正在做什么，能否在关键时刻介入，以及能否验证结果是否满足目标。
-
-## More to explore
-
-[Claude Code × Remotion 实践指南](https://github.com/Vinniechenyu/claude-code-remotion-guide) — 记录用 AI 协作制作视频的流程与常见问题。
 
 欢迎通过相关项目的 Issues 交流 Agent 体验、AI 设计工作流与开发者工具。
